@@ -1,4 +1,4 @@
-package ru.mirea.task3.Format1;
+package ru.mirea.task03.Format1;
 
 import java.text.NumberFormat;
 import java.util.Locale;
