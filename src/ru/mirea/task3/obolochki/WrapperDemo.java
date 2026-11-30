@@ -1,4 +1,4 @@
-package ru.mirea.task3.obolochki;
+package ru.mirea.task03.obolochki;
 
 public class WrapperDemo {
     public static void main(String[] args) {
