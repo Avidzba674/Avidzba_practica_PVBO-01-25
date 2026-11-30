@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie3;
+package ru.mirea.task02.Zadanie3;
 
 public class Circle {
     private Point center;
