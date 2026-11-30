@@ -1,4 +1,4 @@
-package ru.mirea.task4.Zadanie1;
+package ru.mirea.task04.Zadanie1;
 
 public enum Season { // специальный тип данных, который задает строго ограниченный список фиксированных констант
     WINTER(-5.0) {
