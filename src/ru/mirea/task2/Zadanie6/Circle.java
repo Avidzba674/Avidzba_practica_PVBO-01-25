@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie6;
+package ru.mirea.task02.Zadanie6;
 
 class Circle {
     private double x;
