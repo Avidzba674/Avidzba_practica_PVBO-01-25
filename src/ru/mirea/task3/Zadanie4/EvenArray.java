@@ -1,4 +1,4 @@
-package ru.mirea.task3.Zadanie4;
+package ru.mirea.task03.Zadanie4;
 
 import java.util.Scanner;
 
