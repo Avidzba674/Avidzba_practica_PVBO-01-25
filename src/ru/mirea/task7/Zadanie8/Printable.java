@@ -1,4 +1,4 @@
-package ru.mirea.task7.Zadanie8;
+package ru.mirea.task07.Zadanie8;
 
 public interface Printable {
     void print();
