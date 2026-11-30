@@ -1,4 +1,4 @@
-package ru.mirea.task7.Zadanie8;
+package ru.mirea.task07.Zadanie8;
 
 public class Book implements Printable {
     private final String name;
