@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie4;
+package ru.mirea.task02.Zadanie4;
 
 import java.util.ArrayList;
 import java.util.Scanner;
