@@ -1,4 +1,4 @@
-package ru.mirea.task6;
+package ru.mirea.task06;
 
 import java.util.ArrayList;
 import java.util.List;
