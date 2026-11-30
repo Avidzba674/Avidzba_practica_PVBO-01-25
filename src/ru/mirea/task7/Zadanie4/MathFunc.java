@@ -1,4 +1,4 @@
-package ru.mirea.task7.Zadanie4;
+package ru.mirea.task07.Zadanie4;
 
 public class MathFunc implements MathCalculable {
 
