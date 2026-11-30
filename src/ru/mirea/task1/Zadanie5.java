@@ -1,4 +1,4 @@
-package ru.mirea.task1;
+package ru.mirea.task01;
 
 public class Zadanie5 { // вычисляет факториал числа
 
