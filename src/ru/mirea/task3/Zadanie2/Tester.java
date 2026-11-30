@@ -1,4 +1,4 @@
-package ru.mirea.task3.Zadanie2;
+package ru.mirea.task03.Zadanie2;
 
 import java.util.Arrays;
 import java.util.Random;
