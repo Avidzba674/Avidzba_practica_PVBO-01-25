@@ -1,4 +1,4 @@
-package ru.mirea.task8;
+package ru.mirea.task08;
 
 import java.util.Scanner;
 
