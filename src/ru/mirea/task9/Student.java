@@ -1,4 +1,4 @@
-package ru.mirea.task9;
+package ru.mirea.task09;
 
 public class Student implements Comparable<Student> {
     private int iDNumber;        // номер студенческого билета
