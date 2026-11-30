@@ -1,4 +1,4 @@
-package ru.mirea.task6;
+package ru.mirea.task06;
 
 public class OnlineComputerShop {
     public static void main(String[] args) {
