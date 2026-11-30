@@ -1,4 +1,4 @@
-package ru.mirea.task1;
+package ru.mirea.task01;
 
 public class Zadanie4 { // выводит 10 первых чисел гармонического ряда
     public static void main(String[] args) {
