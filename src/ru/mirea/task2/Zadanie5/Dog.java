@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie5;
+package ru.mirea.task02.Zadanie5;
 
 class Dog {
     private String name;
