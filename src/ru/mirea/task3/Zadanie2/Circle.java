@@ -1,4 +1,4 @@
-package ru.mirea.task3.Zadanie2;
+package ru.mirea.task03.Zadanie2;
 
 public class Circle implements Comparable<Circle> {
     private Point center;
