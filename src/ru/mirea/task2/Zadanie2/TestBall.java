@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie2;
+package ru.mirea.task02.Zadanie2;
 
 public class TestBall {
     public static void main(String[] args) {
