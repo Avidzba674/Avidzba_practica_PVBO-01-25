@@ -1,4 +1,4 @@
-package ru.mirea.task4.Zadanie1;
+package ru.mirea.task04.Zadanie1;
 
 public class SeasonTest {
     public static void main(String[] args) {
