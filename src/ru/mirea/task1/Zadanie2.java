@@ -1,4 +1,4 @@
-package ru.mirea.task1;
+package ru.mirea.task01;
 import java.util.Scanner;
 
 public class Zadanie2 { // программа считает сумму, максимальное и минимальное число
