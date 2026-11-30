@@ -1,4 +1,4 @@
-package ru.mirea.task6;
+package ru.mirea.task06;
 
 public class Memory implements Printable { //класс берет на себя обязательство реализовать контракт
     private final String type;
