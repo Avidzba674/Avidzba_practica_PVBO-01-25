@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie9;
+package ru.mirea.task02.Zadanie9;
 
 import java.util.ArrayList;
 import java.util.Collections;
