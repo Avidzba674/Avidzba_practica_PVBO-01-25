@@ -1,4 +1,4 @@
-package ru.mirea.task6;
+package ru.mirea.task06;
 
 public enum CpuBrand {
     INTEL("Intel"),
