@@ -1,4 +1,4 @@
-package ru.mirea.task9;
+package ru.mirea.task09;
 
 public class InsertionSortTest { //вставками
 
