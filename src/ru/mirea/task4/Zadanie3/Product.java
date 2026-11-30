@@ -1,4 +1,4 @@
-package ru.mirea.task4.Zadanie3;
+package ru.mirea.task04.Zadanie3;
 
 public class Product {
     private final String name;
