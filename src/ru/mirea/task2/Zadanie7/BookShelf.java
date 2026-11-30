@@ -1,4 +1,4 @@
-package ru.mirea.task2.Zadanie7;
+package ru.mirea.task02.Zadanie7;
 
 import java.util.ArrayList;
 import java.util.Comparator;
