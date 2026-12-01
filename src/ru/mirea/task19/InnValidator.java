@@ -11,7 +11,7 @@ public class InnValidator {
     // проверка ИНН: длина, только цифры, контрольные числа
     public static void validate(String inn) throws InvalidInnException {
         if (inn == null || inn.trim().isEmpty()) {
-            throw new InvalidInnExeption("ИНН не введён");
+            throw new InvalidInnException("ИНН не введён");
         }
         if (!inn.matches("\\d+")) {
             throw new InvalidInnException("ИНН должен состоять только из цифр: " + inn);

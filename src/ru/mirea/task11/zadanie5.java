@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;
 
-public class zadanie5 {
+public class zadanie5 { //программа для замера производительности
     static final int N = 100_000;
     static final int OPS = 10_000;
 
