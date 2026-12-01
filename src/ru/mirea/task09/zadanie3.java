@@ -9,17 +9,16 @@ public class zadanie3 { //слиянием
 
     // сортировка слиянием для списка
     public static List<Student> mergeSort(List<Student> list) {
-        if (list.size() <= 1) {                  // базовый случай: 0 или 1 элемент уже отсортирован
+        if (list.size() <= 1) {
             return list;
         }
         int middle = list.size() / 2;
         // делим список на две половины
         List<Student> left = mergeSort(new ArrayList<>(list.subList(0, middle)));
         List<Student> right = mergeSort(new ArrayList<>(list.subList(middle, list.size())));
-        return merge(left, right);               // сливаем отсортированные половины
+        return merge(left, right);
     }
 
-    // слияние двух ОТСОРТИРОВАННЫХ списков в один отсортированный
     public static List<Student> merge(List<Student> left, List<Student> right) {
         List<Student> result = new ArrayList<>();
         int i = 0;
@@ -33,7 +32,6 @@ public class zadanie3 { //слиянием
                 j++;
             }
         }
-        // дописываем остаток того списка, который не закончился
         while (i < left.size()) {
             result.add(left.get(i));
             i++;
@@ -70,11 +68,9 @@ public class zadanie3 { //слиянием
         System.out.println("Второй список:");
         printList(group2);
 
-        // 1) сортируем каждый список слиянием
         List<Student> sorted1 = mergeSort(group1);
         List<Student> sorted2 = mergeSort(group2);
 
-        // 2) сливаем два отсортированных списка в один
         List<Student> all = merge(sorted1, sorted2);
 
         System.out.println("Общий отсортированный список (по iDNumber):");

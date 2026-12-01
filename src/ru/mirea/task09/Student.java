@@ -1,10 +1,10 @@
 package ru.mirea.task09;
 
 public class Student implements Comparable<Student> {
-    private int iDNumber;        // номер студенческого билета
+    private int iDNumber;
     private String firstName;
     private String lastName;
-    private double gpa;          // средний балл
+    private double gpa;
 
     public Student(int iDNumber, String firstName, String lastName, double gpa) {
         this.iDNumber = iDNumber;
@@ -22,7 +22,6 @@ public class Student implements Comparable<Student> {
     public double getGpa() { return gpa; }
     public void setGpa(double gpa) { this.gpa = gpa; }
 
-    // отрицательное - этот студент раньше, положительное - позже, 0 - равны
     @Override //аннотация
     public int compareTo(Student other) {
         return Integer.compare(this.iDNumber, other.iDNumber);
